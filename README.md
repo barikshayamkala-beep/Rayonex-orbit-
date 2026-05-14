@@ -27,8 +27,8 @@ cp .env.local.example .env.local
 
 Ab `.env.local` file open karo aur apni **NAYI** Kling API keys daalo:
 ```
-KLING_ACCESS_KEY=tumhari_access_key
-KLING_SECRET_KEY=tumhari_secret_key
+KLING_ACCESS_KEY=AagJdgDdTgbQda9gADApykP9MAKPRHJY
+KLING_SECRET_KEY=Q8TgfrmQtbdQybgmY3LRYkAa4adffA9y
 ```
 
 > ⚠️ IMPORTANT: Purani keys revoke karo aur nayi banao!
